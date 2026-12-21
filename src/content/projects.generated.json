@@ -1,1 +1,35 @@
-[]
+[
+  {
+    "slug": "projects-subtrackr-subscription-reminder-directly-on-whatsapp",
+    "title": "Subtrackr",
+    "summary": "Smart Subscription management\nAvoid accidental billings unlike 60% of the world",
+    "outcome": "Savings worth ₹3.78 cr",
+    "tags": [
+      "analytics",
+      "dashboard",
+      "smart reminders"
+    ],
+    "image": "/content/projects/projects-subtrackr-subscription-reminder-directly-on-whatsapp/b024726ed82e6545.png",
+    "challenge": "Nothing specific",
+    "approach": "Vibe coded this",
+    "result": "",
+    "link": "https://subscription-reminder-pro.vercel.app/",
+    "date": "2025-10-30"
+  },
+  {
+    "slug": "projects-himanshu-todoonsteroids-examplanner",
+    "title": "TODOonSTEROIDS",
+    "summary": "AI exam planner",
+    "outcome": "",
+    "tags": [
+      "analytics",
+      "exam planner"
+    ],
+    "image": "/content/projects/projects-himanshu-todoonsteroids-examplanner/c7b850c905ebb974.png",
+    "challenge": "",
+    "approach": "",
+    "result": "",
+    "link": "https://todoonsteroids.vercel.app",
+    "date": "2026-10-22"
+  }
+]

@@ -49,7 +49,7 @@ function ProjectsPage() {
           Selected Projects
         </h1>
         <p className="mt-4 max-w-2xl text-lg text-muted-foreground">
-          A selection of products and product work across discovery, strategy, UX, and execution.
+          A selection of products and product work across discovery, strategy, UX, and execution. (Scroll down)
         </p>
 
         {projects.length === 0 ? (
